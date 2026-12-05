@@ -201,6 +201,12 @@ window.ZENITH = {
     // Loot
     {
       category: "Loot",
+      title: "Runemetal167 · Alchemical Hydra",
+      caption: "Alchemical Hydra · 1,527 kc",
+      image: "gallery/loot/Runemetal167_Hydra_Lootpng.png",
+    },
+    {
+      category: "Loot",
       title: "Xander OSRS · Vardorvis · Ultor vestige",
       caption: "Vardorvis · 1,036 kc",
       image: "gallery/loot/Ultor_Vestige_XanderOSRS.png",
